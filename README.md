@@ -6,7 +6,7 @@ Site estático em HTML, CSS e JavaScript, hospedado na Vercel.
 
 ## HelpDesk Pro
 
-Central de chamados de TI (v8.18.1), projeto pessoal em desenvolvimento contínuo: conta real no Supabase e demonstração sem cadastro, telas separadas para solicitante e técnico, SLA em horário comercial com feriados, base de conhecimento com 45 artigos, ITIL, multi-empresa e PWA instalável. React + TypeScript + Supabase, com 841 testes unitários, 179 de ponta a ponta e 202 verificações de banco.
+Central de chamados de TI (v8.28.0), projeto pessoal em desenvolvimento contínuo: conta real no Supabase e demonstração sem cadastro, telas separadas para solicitante e técnico, SLA por prioridade (com opção de horário comercial e feriados), base de conhecimento com 45 artigos, ITIL, multi-empresa, widget de chat embutível e PWA instalável. React + TypeScript + Supabase, com 906 testes unitários, 206 de ponta a ponta e 223 verificações de banco.
 
 - Demo: [joaovitorpru.github.io/helpdesk-pro](https://joaovitorpru.github.io/helpdesk-pro/)
 - Código: [github.com/JoaoVitorPru/helpdesk-pro](https://github.com/JoaoVitorPru/helpdesk-pro)
